@@ -1,16 +1,41 @@
-# React + Vite
+# Todo Manager
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A simple, single-page todo app built with React. Add tasks, edit them, mark them complete, or delete them. Todos are saved in the browser's local storage.
 
-Currently, two official plugins are available:
+## Screenshots
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+### Empty State
+![Todo app with an empty list](docs/screenshots/todo-empty.png)
 
-## React Compiler
+### Active Todos
+![Todo app with active todos](docs/screenshots/todo-with-items.png)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### Edited & Completed Todos
+![Todo app with a completed and edited todo](docs/screenshots/todo-completed.png)
 
-## Expanding the Oxlint configuration
+## Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+- Add todo items.
+- Edit existing todo text.
+- Mark todos as complete or incomplete.
+- Delete todos.
+- Persist the todo list in browser `localStorage`.
+- Use React Context to share todo state and actions between components.
+- Visually distinguish completed todos from active ones.
+
+## Technologies
+
+- **React 19** — UI components and application state.
+- **Vite 8** — development server and production build.
+- **Tailwind CSS 4** — utility-based styling.
+- **JavaScript (ES modules)** — application code.
+- **Browser localStorage** — client-side persistence.
+
+There is no backend or database. Todo data is stored only in the current browser's local storage.
+
+## Getting started
+
+Install dependencies:
+
+```bash
+npm install
