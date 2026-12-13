@@ -1,0 +1,2 @@
+export { Todocontext as TodoContext, TodoProvider, useTodo } from './Todocontext'
+  // ye file humne islye banayi hai other files me context ko import karne ke liye. Agar hum directly Todocontext.js file me se import karenge to hume har baar Todocontext.js ka path likhna padega. Isliye humne ek index.js file banayi hai jisme humne Todocontext.js file ke sare exports ko re-export kiya hai. Ab hum other files me se sirf index.js file ko import karke context ko access kar sakte hai.
