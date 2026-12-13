@@ -8,7 +8,7 @@ A simple, single-page todo app built with React. Add tasks, edit them, mark them
 ![Todo app with an empty list](docs/screenshots/todo-empty.png)
 
 ### Active Todos
-![Todo app with active todos](docs/screenshots/todo-with-items.png)
+![Todo app with active todos](docs/screenshots/todo-active-items.png)
 
 ### Edited & Completed Todos
 ![Todo app with a completed and edited todo](docs/screenshots/todo-completed.png)
